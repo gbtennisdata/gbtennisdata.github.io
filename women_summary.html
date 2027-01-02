@@ -6,10 +6,10 @@
       content="
         default-src 'self';
 
-        frame-src https://tnnslive.com https://*.instagram.com;
-        child-src https://tnnslive.com https://*.instagram.com;
+        frame-src https://tnnslive.com https://*.instagram.com ;
+        child-src https://tnnslive.com https://*.instagram.com ;
 
-        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com;
+        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com https://cdn.counter.dev;
 
         style-src 'self' 'unsafe-inline' https://tnnslive.com https://*.instagram.com;
 
@@ -17,18 +17,19 @@
 
         font-src 'self' https://tnnslive.com;
 
-        connect-src 'self' https://tnnslive.com https://*.instagram.com;
+        connect-src 'self' https://tnnslive.com https://*.instagram.com https://t.counter.dev;
 
         object-src 'none';
         base-uri 'self';
         form-action 'self';
-        frame-ancestors 'self';
+        <!--frame-ancestors 'self';-->
       ">
 <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Summary of British women">
   <title>women's summary – GB Tennis Data</title>
   <link rel="stylesheet" type="text/css" href="base_style.css">
+  <script src="counter.js" defer></script>
 </head>
 </body>
 <div id=header-container></div>
@@ -127,7 +128,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td>11</td>
       <td>2</td>
       <td>70</td>
-      <td>Last played 9 weeks ago</td>
+      <td><NA></td>
     </tr>
     <tr>
       <td>Fran Jones</td>
@@ -163,7 +164,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-right">&#10148;</span> 0</td>
       <td>27</td>
       <td><NA></td>
-      <td>WTA125 Canberra Qualifying</td>
+      <td><NA></td>
       <td>Australian Open Qualifying</td>
       <td>1 pt on 11 Jan</td>
       <td>1</td>
@@ -183,7 +184,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td>9</td>
       <td>6</td>
       <td>200</td>
-      <td>Last played 6 weeks ago</td>
+      <td><NA></td>
     </tr>
     <tr>
       <td>Hannah Klugman</td>
@@ -239,7 +240,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td>–</td>
       <td>–</td>
       <td>38</td>
-      <td>Last played 7 weeks ago</td>
+      <td><NA></td>
     </tr>
     <tr>
       <td>Mika Stojsavljevic</td>
@@ -289,7 +290,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-right">&#10148;</span> 0</td>
       <td>24</td>
       <td><NA></td>
-      <td><NA></td>
+      <td>W50 Stockholm</td>
       <td><NA></td>
       <td>1 pt on 17 Jan</td>
       <td>1</td>
@@ -583,7 +584,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-right">&#10148;</span> 0</td>
       <td>26</td>
       <td><NA></td>
-      <td><NA></td>
+      <td>UTR PTT Stirling</td>
       <td><NA></td>
       <td>1 pt on 7 Jun</td>
       <td>–</td>
@@ -863,7 +864,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td></td>
       <td>23</td>
       <td><NA></td>
-      <td><NA></td>
+      <td>UTR PTT Stirling</td>
       <td><NA></td>
       <td>1 pt on 12 Aug</td>
       <td>–</td>
@@ -919,7 +920,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td></td>
       <td>18</td>
       <td>British Tour Loughborough</td>
-      <td><NA></td>
+      <td>UTR PTT Stirling</td>
       <td><NA></td>
       <td>1 pt on 19 Jul</td>
       <td>–</td>
@@ -1031,7 +1032,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td></td>
       <td>18</td>
       <td>British Tour Loughborough</td>
-      <td>US College (Iowa State)</td>
+      <td>UTR PTT Stirling</td>
       <td>US College (Iowa State)</td>
       <td></td>
       <td>–</td>
@@ -1180,6 +1181,20 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td>1 point</td>
     </tr>
     <tr>
+      <td>Halle Pringle</td>
+      <td>–</td>
+      <td></td>
+      <td>24</td>
+      <td><NA></td>
+      <td>UTR PTT Stirling</td>
+      <td><NA></td>
+      <td></td>
+      <td>–</td>
+      <td>–</td>
+      <td>–</td>
+      <td><NA></td>
+    </tr>
+    <tr>
       <td>Marelie Raath</td>
       <td>–</td>
       <td></td>
@@ -1306,6 +1321,20 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><NA></td>
     </tr>
     <tr>
+      <td>Heather Barlow</td>
+      <td>–</td>
+      <td></td>
+      <td>22</td>
+      <td><NA></td>
+      <td>UTR PTT Stirling</td>
+      <td><NA></td>
+      <td></td>
+      <td>–</td>
+      <td>–</td>
+      <td>–</td>
+      <td><NA></td>
+    </tr>
+    <tr>
       <td>Meira Geras</td>
       <td>–</td>
       <td></td>
@@ -1353,7 +1382,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td></td>
       <td>14</td>
       <td><NA></td>
-      <td><NA></td>
+      <td>UTR PTT Stirling</td>
       <td><NA></td>
       <td>2 pts on 1 Nov</td>
       <td>–</td>
@@ -1369,6 +1398,20 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><NA></td>
       <td>W35 Port St. Lucie, FL Alternate</td>
       <td><NA></td>
+      <td></td>
+      <td>–</td>
+      <td>–</td>
+      <td>–</td>
+      <td><NA></td>
+    </tr>
+    <tr>
+      <td>Tamara Kuti</td>
+      <td>–</td>
+      <td></td>
+      <td>–</td>
+      <td><NA></td>
+      <td>UTR PTT Stirling</td>
+      <td>US College (Connecticut)</td>
       <td></td>
       <td>–</td>
       <td>–</td>

@@ -6,10 +6,10 @@
       content="
         default-src 'self';
 
-        frame-src https://tnnslive.com https://*.instagram.com;
-        child-src https://tnnslive.com https://*.instagram.com;
+        frame-src https://tnnslive.com https://*.instagram.com ;
+        child-src https://tnnslive.com https://*.instagram.com ;
 
-        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com;
+        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com https://cdn.counter.dev;
 
         style-src 'self' 'unsafe-inline' https://tnnslive.com https://*.instagram.com;
 
@@ -17,18 +17,19 @@
 
         font-src 'self' https://tnnslive.com;
 
-        connect-src 'self' https://tnnslive.com https://*.instagram.com;
+        connect-src 'self' https://tnnslive.com https://*.instagram.com https://t.counter.dev;
 
         object-src 'none';
         base-uri 'self';
         form-action 'self';
-        frame-ancestors 'self';
+        <!--frame-ancestors 'self';-->
       ">
 <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="British men competing in pro events this week">
   <title>Men competing in singles this week – GB Tennis Data</title>
   <link rel="stylesheet" type="text/css" href="base_style.css">
+  <script src="counter.js" defer></script>
 </head>
 </body>
 <div id=header-container></div>
@@ -82,8 +83,8 @@ week-table th:nth-child(6), .roster-table td:nth-child(6) { width: 9%; }
     <tr>
       <td>Jake Fearnley</td>
       <td>ATP 500 Brisbane</td>
-      <td>QR1</td>
-      <td></td>
+      <td>FQR</td>
+      <td>13</td>
       <td><a href="https://www.atptour.com/en/scores/current/brisbane/339/live-scores" target="_blank">Live scores</a></td>
       <td><a href="https://www.atptour.com/en/scores/current/brisbane/339/draws" target="_blank">Draw</a></td>
     </tr>
@@ -96,18 +97,34 @@ week-table th:nth-child(6), .roster-table td:nth-child(6) { width: 9%; }
       <td><a href="https://www.atptour.com/en/scores/current/brisbane/339/draws" target="_blank">Draw</a></td>
     </tr>
     <tr>
-      <td>Toby Samuel</td>
-      <td>ATP 500 Brisbane</td>
+      <td>Henry Searle</td>
+      <td>Challenger 125 Canberra</td>
       <td>QR1</td>
       <td></td>
-      <td><a href="https://www.atptour.com/en/scores/current/brisbane/339/live-scores" target="_blank">Live scores</a></td>
-      <td><a href="https://www.atptour.com/en/scores/current/brisbane/339/draws" target="_blank">Draw</a></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/canberra/7393/live-scores" target="_blank">Live scores</a></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/canberra/7393/draws?matchtype=qualifiersingles" target="_blank">Draw</a></td>
+    </tr>
+    <tr>
+      <td>Felix Gill</td>
+      <td>Challenger 75 Noumea</td>
+      <td>QR1</td>
+      <td></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/noumea/2205/live-scores" target="_blank">Live scores</a></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/noumea/2205/draws" target="_blank">Draw</a></td>
+    </tr>
+    <tr>
+      <td>Harry Wendelken</td>
+      <td>Challenger 75 Noumea</td>
+      <td>QR1</td>
+      <td></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/noumea/2205/live-scores" target="_blank">Live scores</a></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/noumea/2205/draws" target="_blank">Draw</a></td>
     </tr>
     <tr>
       <td>Arthur Fery</td>
       <td>ATP&nbsp;&nbsp;United Cup</td>
       <td>RR</td>
-      <td></td>
+      <td>15</td>
       <td><a href="https://www.unitedcup.com/en/scores/live-scores" target="_blank">Live scores</a></td>
       <td><a href="https://www.unitedcup.com/en/scores/2027-schedule" target="_blank">Draw</a></td>
     </tr>
@@ -174,10 +191,18 @@ week-table th:nth-child(6), .roster-table td:nth-child(6) { width: 9%; }
       <td></td>
       <td><a href="https://www.world.tennis/en/tournament/m15-monastir/tun/2026/m-itf-tun-2026-055/draws-and-results/" target="_blank">Draw</a></td>
     </tr>
+    <tr>
+      <td>Toby Samuel</td>
+      <td>ATP 500 Brisbane</td>
+      <td>QR1</td>
+      <td></td>
+      <td></td>
+      <td><a href="https://www.atptour.com/en/scores/current/brisbane/339/draws" target="_blank">Draw</a></td>
+    </tr>
   </tbody>
 </table>
    
-Last updated: 1 January 9:25AM
+Last updated: 2 January 11:51AM
 </div>
 </div>
 

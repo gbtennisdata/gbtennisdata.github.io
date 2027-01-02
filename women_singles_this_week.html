@@ -6,10 +6,10 @@
       content="
         default-src 'self';
 
-        frame-src https://tnnslive.com https://*.instagram.com;
-        child-src https://tnnslive.com https://*.instagram.com;
+        frame-src https://tnnslive.com https://*.instagram.com ;
+        child-src https://tnnslive.com https://*.instagram.com ;
 
-        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com;
+        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com https://cdn.counter.dev;
 
         style-src 'self' 'unsafe-inline' https://tnnslive.com https://*.instagram.com;
 
@@ -17,18 +17,19 @@
 
         font-src 'self' https://tnnslive.com;
 
-        connect-src 'self' https://tnnslive.com https://*.instagram.com;
+        connect-src 'self' https://tnnslive.com https://*.instagram.com https://t.counter.dev;
 
         object-src 'none';
         base-uri 'self';
         form-action 'self';
-        frame-ancestors 'self';
+        <!--frame-ancestors 'self';-->
       ">
 <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="British women competing in pro events this week">
   <title>Women competing in singles this week – GB Tennis Data</title>
   <link rel="stylesheet" type="text/css" href="base_style.css">
+  <script src="counter.js" defer></script>
 </head>
 </body>
 <div id=header-container></div>
@@ -82,16 +83,16 @@ week-table th:nth-child(6), .roster-table td:nth-child(6) { width: 9%; }
     <tr>
       <td>Amarni Banks</td>
       <td>W15 Monastir</td>
-      <td>QF</td>
-      <td>3</td>
+      <td>Final</td>
+      <td>10</td>
       <td><a href="https://www.world.tennis/en/world-tennis-tour-live/" target="_blank">Live scores</a></td>
       <td><a href="https://www.world.tennis/en/tournament/w15-monastir/tun/2026/w-itf-tun-2026-048/draws-and-results/" target="_blank">Draw</a></td>
     </tr>
     <tr>
       <td>Katie Boulter</td>
       <td>WTA500 Brisbane</td>
-      <td>R48</td>
-      <td></td>
+      <td>R64</td>
+      <td>1</td>
       <td><a href="https://www.wtatennis.com/tournaments/800/brisbane/2027/draws/scores" target="_blank">Live scores</a></td>
       <td><a href="https://www.wtatennis.com/tournaments/800/brisbane/2027/draws/#main-content" target="_blank">Draw</a></td>
     </tr>
@@ -99,9 +100,41 @@ week-table th:nth-child(6), .roster-table td:nth-child(6) { width: 9%; }
       <td>Emma Raducanu</td>
       <td>WTA500 United Cup</td>
       <td>RR</td>
-      <td></td>
+      <td>32</td>
       <td><a href="https://www.unitedcup.com/en/scores/live-scores" target="_blank">Live scores</a></td>
       <td><a href="https://www.unitedcup.com/en/scores/2027-schedule" target="_blank">Draw</a></td>
+    </tr>
+    <tr>
+      <td>Harriet Dart</td>
+      <td>WTA250 Auckland</td>
+      <td>R32</td>
+      <td>1</td>
+      <td><a href="https://www.wtatennis.com/tournaments/1049/auckland/2027/scores" target="_blank">Live scores</a></td>
+      <td><a href="https://www.wtatennis.com/tournaments/1049/auckland/2027/draws/#main-content" target="_blank">Draw</a></td>
+    </tr>
+    <tr>
+      <td>Sonay Kartal</td>
+      <td>WTA250 Auckland</td>
+      <td>R32</td>
+      <td>1</td>
+      <td><a href="https://www.wtatennis.com/tournaments/1049/auckland/2027/scores" target="_blank">Live scores</a></td>
+      <td><a href="https://www.wtatennis.com/tournaments/1049/auckland/2027/draws/#main-content" target="_blank">Draw</a></td>
+    </tr>
+    <tr>
+      <td>Alicia Dudeney</td>
+      <td>WTA125 Canberra</td>
+      <td>QR1</td>
+      <td>1</td>
+      <td><a href="https://www.wtatennis.com/tournaments/2096/canberra-125/2027/scores/#main-content" target="_blank">Live scores</a></td>
+      <td><a href="https://www.wtatennis.com/tournaments/2096/canberra-125/2027/draws/" target="_blank">Draw</a></td>
+    </tr>
+    <tr>
+      <td>Heather Watson</td>
+      <td>WTA125 Canberra</td>
+      <td>QR1</td>
+      <td>1</td>
+      <td><a href="https://www.wtatennis.com/tournaments/2096/canberra-125/2027/scores/#main-content" target="_blank">Live scores</a></td>
+      <td><a href="https://www.wtatennis.com/tournaments/2096/canberra-125/2027/draws/" target="_blank">Draw</a></td>
     </tr>
   </tbody>
 </table>
@@ -137,7 +170,7 @@ week-table th:nth-child(6), .roster-table td:nth-child(6) { width: 9%; }
   </tbody>
 </table>
    
-Last updated: 1 January 11:14AM
+Last updated: 2 January 12:02PM
 </div>
 </div>
 

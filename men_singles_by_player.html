@@ -5,10 +5,10 @@
       content="
         default-src 'self';
 
-        frame-src https://tnnslive.com https://*.instagram.com;
-        child-src https://tnnslive.com https://*.instagram.com;
+        frame-src https://tnnslive.com https://*.instagram.com ;
+        child-src https://tnnslive.com https://*.instagram.com ;
 
-        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com;
+        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com https://cdn.counter.dev;
 
         style-src 'self' 'unsafe-inline' https://tnnslive.com https://*.instagram.com;
 
@@ -16,18 +16,19 @@
 
         font-src 'self' https://tnnslive.com;
 
-        connect-src 'self' https://tnnslive.com https://*.instagram.com;
+        connect-src 'self' https://tnnslive.com https://*.instagram.com https://t.counter.dev;
 
         object-src 'none';
         base-uri 'self';
         form-action 'self';
-        frame-ancestors 'self';
+        <!--frame-ancestors 'self';-->
       ">
 <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Tournaments that count towards British men's ranking points for the last 52 weeks">
   <title>men's singles ranking points breakdown – GB Tennis Data</title>
   <link rel="stylesheet" type="text/css" href="base_style.css">
+  <script src="counter.js" defer></script>
 </head>
 </body>
 <div id=header-container></div>
@@ -706,7 +707,7 @@ window.addEventListener("resize", updateSelectorHeight);
             <summary>
                 Counted tournaments (2)
             </summary>
-        <table id='counted_82' data-sort-asc='true'><thead><tr><th onclick='sortTable("counted_82",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("counted_82",1)'>Date dropping<span class='arrow'></span></th><th onclick='sortTable("counted_82",2)'>Round<span class='arrow'></span></th><th onclick='sortTable("counted_82",3)'>Ranking points<span class='arrow'></span></th><th onclick='sortTable("counted_82",4)'>Reason to count<span class='arrow'></span></th></tr></thead><tbody><tr><td>M25 Redbridge</td><td>1 November 2027</td><td>R16 (QWC)</td><td data-sort='1'>1</td><td>Best remaining</td></tr><tr><td>M25 Sheffield</td><td>8 November 2027</td><td>R32 (Q)</td><td data-sort='-'>-</td><td>Best remaining</td></tr></tbody></table></details></div><div class='card' id='Jake_Fearnley' data-has-to-add='false' data-drop-match='false'><div class=card-header><h2>Jake Fearnley</h2><h3>Total points: 671</h3></div>
+        <table id='counted_82' data-sort-asc='true'><thead><tr><th onclick='sortTable("counted_82",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("counted_82",1)'>Date dropping<span class='arrow'></span></th><th onclick='sortTable("counted_82",2)'>Round<span class='arrow'></span></th><th onclick='sortTable("counted_82",3)'>Ranking points<span class='arrow'></span></th><th onclick='sortTable("counted_82",4)'>Reason to count<span class='arrow'></span></th></tr></thead><tbody><tr><td>M25 Redbridge</td><td>1 November 2027</td><td>R16 (QWC)</td><td data-sort='1'>1</td><td>Best remaining</td></tr><tr><td>M25 Sheffield</td><td>8 November 2027</td><td>R32 (Q)</td><td data-sort='-'>-</td><td>Best remaining</td></tr></tbody></table></details></div><div class='card' id='Jake_Fearnley' data-has-to-add='true' data-drop-match='false'><div class=card-header><h2>Jake Fearnley</h2><h3>Total points: 671</h3></div>
         <details id="details_counted_83" open
                  onclick="toggleArrow('details_counted_83', 'arrow_counted_83')">
             <summary>
@@ -718,7 +719,13 @@ window.addEventListener("resize", updateSelectorHeight);
             <summary>
                 Not Counted tournaments (9)
             </summary>
-        <table id='not_counted_83' data-sort-asc='true'><thead><tr><th onclick='sortTable("not_counted_83",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("not_counted_83",1)'>Date dropping<span class='arrow'></span></th><th onclick='sortTable("not_counted_83",2)'>Round<span class='arrow'></span></th><th onclick='sortTable("not_counted_83",3)'>Ranking points<span class='arrow'></span></th></tr></thead><tbody><tr><td>Challenger 125 Helsinki</td><td>22 November 2027</td><td>R16 </td><td data-sort='8'>8</td></tr><tr><td>ATP 250 Adelaide</td><td>18 January 2027</td><td>R32 </td><td data-sort='7'>7</td></tr><tr><td>Challenger 125 Lille</td><td>22 February 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>Challenger 100 St. Brieuc</td><td>1 March 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>Challenger 175 Phoenix</td><td>15 March 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>Challenger 175 Bordeaux</td><td>17 May 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>Challenger 125 Birmingham</td><td>7 June 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>ATP Masters 1000 Cincinnati</td><td>23 August 2027</td><td>QR1 </td><td data-sort='-'>-</td></tr><tr><td>ATP 250 Stockholm</td><td>15 November 2027</td><td>FQR </td><td data-sort='-'>-</td></tr></tbody></table></details></div><div class='card' id='Arthur_Fery' data-has-to-add='false' data-drop-match='false'><div class=card-header><h2>Arthur Fery</h2><h3>Total points: 1475</h3></div>
+        <table id='not_counted_83' data-sort-asc='true'><thead><tr><th onclick='sortTable("not_counted_83",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("not_counted_83",1)'>Date dropping<span class='arrow'></span></th><th onclick='sortTable("not_counted_83",2)'>Round<span class='arrow'></span></th><th onclick='sortTable("not_counted_83",3)'>Ranking points<span class='arrow'></span></th></tr></thead><tbody><tr><td>Challenger 125 Helsinki</td><td>22 November 2027</td><td>R16 </td><td data-sort='8'>8</td></tr><tr><td>ATP 250 Adelaide</td><td>18 January 2027</td><td>R32 </td><td data-sort='7'>7</td></tr><tr><td>Challenger 125 Lille</td><td>22 February 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>Challenger 100 St. Brieuc</td><td>1 March 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>Challenger 175 Phoenix</td><td>15 March 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>Challenger 175 Bordeaux</td><td>17 May 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>Challenger 125 Birmingham</td><td>7 June 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>ATP Masters 1000 Cincinnati</td><td>23 August 2027</td><td>QR1 </td><td data-sort='-'>-</td></tr><tr><td>ATP 250 Stockholm</td><td>15 November 2027</td><td>FQR </td><td data-sort='-'>-</td></tr></tbody></table></details>
+        <details id="details_to_add_83" open
+                 onclick="toggleArrow('details_to_add_83', 'arrow_to_add_83')">
+            <summary>
+                To Add tournaments (1)
+            </summary>
+        <table id='to_add_83' data-sort-asc='true'><thead><tr><th onclick='sortTable("to_add_83",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("to_add_83",1)'>Date adding<span class='arrow'></span></th><th onclick='sortTable("to_add_83",2)'>Round<span class='arrow'></span></th><th onclick='sortTable("to_add_83",3)'>Ranking points<span class='arrow'></span></th><th onclick='sortTable("to_add_83",4)'>Replacing<span class='arrow'></span></th></tr></thead><tbody><tr><td>ATP 500 Brisbane</td><td>11 January 2027</td><td>FQR </td><td data-sort='13'>13</td><td>Nottingham (8 pts)</td></tr></tbody></table></details></div><div class='card' id='Arthur_Fery' data-has-to-add='true' data-drop-match='false'><div class=card-header><h2>Arthur Fery</h2><h3>Total points: 1475</h3></div>
         <details id="details_counted_12" open
                  onclick="toggleArrow('details_counted_12', 'arrow_counted_12')">
             <summary>
@@ -730,7 +737,13 @@ window.addEventListener("resize", updateSelectorHeight);
             <summary>
                 Not Counted tournaments (3)
             </summary>
-        <table id='not_counted_12' data-sort-asc='true'><thead><tr><th onclick='sortTable("not_counted_12",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("not_counted_12",1)'>Date dropping<span class='arrow'></span></th><th onclick='sortTable("not_counted_12",2)'>Round<span class='arrow'></span></th><th onclick='sortTable("not_counted_12",3)'>Ranking points<span class='arrow'></span></th></tr></thead><tbody><tr><td>ATP 500 Munich</td><td>19 April 2027</td><td>QR1 (D)</td><td data-sort='-'>-</td></tr><tr><td>ATP 500 Tokyo</td><td>4 October 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>ATP 250 Lyon</td><td>25 October 2027</td><td>R32 </td><td data-sort='-'>-</td></tr></tbody></table></details></div><div class='card' id='Barney_Fitzpatrick' data-has-to-add='false' data-drop-match='false'><div class=card-header><h2>Barney Fitzpatrick</h2><h3>Total points: 1</h3></div>
+        <table id='not_counted_12' data-sort-asc='true'><thead><tr><th onclick='sortTable("not_counted_12",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("not_counted_12",1)'>Date dropping<span class='arrow'></span></th><th onclick='sortTable("not_counted_12",2)'>Round<span class='arrow'></span></th><th onclick='sortTable("not_counted_12",3)'>Ranking points<span class='arrow'></span></th></tr></thead><tbody><tr><td>ATP 500 Munich</td><td>19 April 2027</td><td>QR1 (D)</td><td data-sort='-'>-</td></tr><tr><td>ATP 500 Tokyo</td><td>4 October 2027</td><td>R32 </td><td data-sort='-'>-</td></tr><tr><td>ATP 250 Lyon</td><td>25 October 2027</td><td>R32 </td><td data-sort='-'>-</td></tr></tbody></table></details>
+        <details id="details_to_add_12" open
+                 onclick="toggleArrow('details_to_add_12', 'arrow_to_add_12')">
+            <summary>
+                To Add tournaments (1)
+            </summary>
+        <table id='to_add_12' data-sort-asc='true'><thead><tr><th onclick='sortTable("to_add_12",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("to_add_12",1)'>Date adding<span class='arrow'></span></th><th onclick='sortTable("to_add_12",2)'>Round<span class='arrow'></span></th><th onclick='sortTable("to_add_12",3)'>Ranking points<span class='arrow'></span></th><th onclick='sortTable("to_add_12",4)'>Replacing<span class='arrow'></span></th></tr></thead><tbody><tr><td>ATP  United Cup</td><td>11 January 2027</td><td>RR </td><td data-sort='15'>15</td><td>Canberra (3 pts)</td></tr></tbody></table></details></div><div class='card' id='Barney_Fitzpatrick' data-has-to-add='false' data-drop-match='false'><div class=card-header><h2>Barney Fitzpatrick</h2><h3>Total points: 1</h3></div>
         <details id="details_counted_14" open
                  onclick="toggleArrow('details_counted_14', 'arrow_counted_14')">
             <summary>

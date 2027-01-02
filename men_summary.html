@@ -6,10 +6,10 @@
       content="
         default-src 'self';
 
-        frame-src https://tnnslive.com https://*.instagram.com;
-        child-src https://tnnslive.com https://*.instagram.com;
+        frame-src https://tnnslive.com https://*.instagram.com ;
+        child-src https://tnnslive.com https://*.instagram.com ;
 
-        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com;
+        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com https://cdn.counter.dev;
 
         style-src 'self' 'unsafe-inline' https://tnnslive.com https://*.instagram.com;
 
@@ -17,18 +17,19 @@
 
         font-src 'self' https://tnnslive.com;
 
-        connect-src 'self' https://tnnslive.com https://*.instagram.com;
+        connect-src 'self' https://tnnslive.com https://*.instagram.com https://t.counter.dev;
 
         object-src 'none';
         base-uri 'self';
         form-action 'self';
-        frame-ancestors 'self';
+        <!--frame-ancestors 'self';-->
       ">
 <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Summary of British men">
   <title>men's summary – GB Tennis Data</title>
   <link rel="stylesheet" type="text/css" href="base_style.css">
+  <script src="counter.js" defer></script>
 </head>
 </body>
 <div id=header-container></div>
@@ -99,7 +100,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td>3</td>
       <td>–</td>
       <td>32</td>
-      <td>Last played 8 weeks ago</td>
+      <td><NA></td>
     </tr>
     <tr>
       <td>Cameron Norrie</td>
@@ -107,13 +108,13 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-right">&#10148;</span> 0</td>
       <td>31</td>
       <td><NA></td>
-      <td>ATP 500 Brisbane</td>
+      <td><NA></td>
       <td>ATP 250 Auckland</td>
       <td>25 pts on 18 Jan</td>
       <td>25</td>
       <td>25</td>
       <td>8</td>
-      <td>Last played 8 weeks ago</td>
+      <td><NA></td>
     </tr>
     <tr>
       <td>Toby Samuel</td>
@@ -127,7 +128,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td>6</td>
       <td>6</td>
       <td>82</td>
-      <td>Last played 6 weeks ago</td>
+      <td><NA></td>
     </tr>
     <tr>
       <td>Jake Fearnley</td>
@@ -141,7 +142,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td>8</td>
       <td>8</td>
       <td>49</td>
-      <td>Last played 6 weeks ago</td>
+      <td><NA></td>
     </tr>
     <tr>
       <td>Jan Choinski</td>
@@ -149,7 +150,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-right">&#10148;</span> 0</td>
       <td>30</td>
       <td><NA></td>
-      <td>ATP United Cup</td>
+      <td><NA></td>
       <td>Australian Open Qualifying</td>
       <td>25 pts on 22 Feb</td>
       <td>6</td>
@@ -177,7 +178,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-up">&#9650;</span> 3</td>
       <td>31</td>
       <td><NA></td>
-      <td><NA></td>
+      <td>ATP United Cup</td>
       <td>Australian Open Qualifying</td>
       <td>25 pts on 11 Jan</td>
       <td>4</td>
@@ -191,7 +192,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-right">&#10148;</span> 0</td>
       <td>23</td>
       <td><NA></td>
-      <td>Ch125 Canberra Qualifying</td>
+      <td><NA></td>
       <td>Australian Open Qualifying</td>
       <td>13 pts on 11 Jan</td>
       <td>7</td>
@@ -211,7 +212,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td>3</td>
       <td>–</td>
       <td>200</td>
-      <td>Last played 6 weeks ago</td>
+      <td><NA></td>
     </tr>
     <tr>
       <td>Ollie Tarvet</td>
@@ -253,7 +254,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td>1</td>
       <td>–</td>
       <td>175</td>
-      <td>Last played 6 weeks ago</td>
+      <td><NA></td>
     </tr>
     <tr>
       <td>Felix Gill</td>
@@ -267,7 +268,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td>4</td>
       <td>1</td>
       <td>211</td>
-      <td>Last played 7 weeks ago</td>
+      <td><NA></td>
     </tr>
     <tr>
       <td>Lui Maxted</td>
@@ -303,7 +304,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-down">&#9660;</span> -2</td>
       <td>28</td>
       <td><NA></td>
-      <td>Ch75 Noumea</td>
+      <td><NA></td>
       <td><NA></td>
       <td>8 pts on 11 Jan</td>
       <td>3</td>
@@ -541,7 +542,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-up">&#9650;</span> 87</td>
       <td>24</td>
       <td><NA></td>
-      <td>Ch75 Noumea Qualigying</td>
+      <td><NA></td>
       <td><NA></td>
       <td>1 pt on 18 Jan</td>
       <td>1</td>
@@ -863,7 +864,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-down">&#9660;</span> -8</td>
       <td>27</td>
       <td><NA></td>
-      <td><NA></td>
+      <td>UTR PTT Stirling</td>
       <td><NA></td>
       <td>1 pt on 1 Nov</td>
       <td>–</td>
@@ -933,7 +934,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-down">&#9660;</span> -14</td>
       <td>19</td>
       <td>British Tour Loughborough (WC)</td>
-      <td><NA></td>
+      <td>UTR PTT Stirling</td>
       <td><NA></td>
       <td></td>
       <td>–</td>
@@ -1073,7 +1074,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-down">&#9660;</span> -14</td>
       <td>28</td>
       <td>British Tour Loughborough</td>
-      <td><NA></td>
+      <td>UTR PTT Stirling</td>
       <td><NA></td>
       <td>1 pt on 8 Feb</td>
       <td>–</td>
@@ -1087,7 +1088,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-down">&#9660;</span> -13</td>
       <td>21</td>
       <td><NA></td>
-      <td><NA></td>
+      <td>UTR PTT Stirling</td>
       <td><NA></td>
       <td></td>
       <td>–</td>
@@ -1101,7 +1102,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-down">&#9660;</span> -10</td>
       <td>25</td>
       <td><NA></td>
-      <td><NA></td>
+      <td>UTR PTT Stirling</td>
       <td><NA></td>
       <td>1 pt on 1 Feb</td>
       <td>–</td>
@@ -1171,7 +1172,7 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><span class="arrow-down">&#9660;</span> -16</td>
       <td>23</td>
       <td><NA></td>
-      <td><NA></td>
+      <td>UTR PTT Stirling</td>
       <td><NA></td>
       <td>1 pt on 15 Feb</td>
       <td>–</td>
@@ -1390,12 +1391,68 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td><NA></td>
     </tr>
     <tr>
+      <td>Cameron Fryer</td>
+      <td>–</td>
+      <td></td>
+      <td>21</td>
+      <td><NA></td>
+      <td>UTR PTT Stirling</td>
+      <td>US College (Alabama)</td>
+      <td></td>
+      <td>–</td>
+      <td>–</td>
+      <td>–</td>
+      <td><NA></td>
+    </tr>
+    <tr>
+      <td>Euan McIntosh</td>
+      <td>–</td>
+      <td></td>
+      <td>31</td>
+      <td><NA></td>
+      <td>UTR PTT Stirling</td>
+      <td><NA></td>
+      <td></td>
+      <td>–</td>
+      <td>–</td>
+      <td>–</td>
+      <td><NA></td>
+    </tr>
+    <tr>
       <td>Dilhan Wasantha</td>
       <td>–</td>
       <td></td>
       <td>20</td>
       <td>M15 Monastir Qualifying</td>
       <td><NA></td>
+      <td><NA></td>
+      <td></td>
+      <td>–</td>
+      <td>–</td>
+      <td>–</td>
+      <td><NA></td>
+    </tr>
+    <tr>
+      <td>David Quayle</td>
+      <td>–</td>
+      <td></td>
+      <td>26</td>
+      <td><NA></td>
+      <td>UTR PTT Stirling</td>
+      <td><NA></td>
+      <td></td>
+      <td>–</td>
+      <td>–</td>
+      <td>–</td>
+      <td><NA></td>
+    </tr>
+    <tr>
+      <td>Callum Mcginn</td>
+      <td>–</td>
+      <td></td>
+      <td>–</td>
+      <td><NA></td>
+      <td>UTR PTT Stirling</td>
       <td><NA></td>
       <td></td>
       <td>–</td>
@@ -1439,6 +1496,20 @@ Next week: <select id="nextweek-filter" class="style-select"></select>
       <td>British Tour Loughborough</td>
       <td>US College (New Mexico)</td>
       <td>US College (New Mexico)</td>
+      <td></td>
+      <td>–</td>
+      <td>–</td>
+      <td>–</td>
+      <td><NA></td>
+    </tr>
+    <tr>
+      <td>Ben Hudson</td>
+      <td>–</td>
+      <td></td>
+      <td>–</td>
+      <td><NA></td>
+      <td>UTR PTT Stirling</td>
+      <td>US College (Kennesaw State)</td>
       <td></td>
       <td>–</td>
       <td>–</td>

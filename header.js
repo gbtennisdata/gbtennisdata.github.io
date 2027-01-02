@@ -1,7 +1,7 @@
 // load-header.js
 document.addEventListener('DOMContentLoaded', () => {
     const headerContainer = document.getElementById('header-container');
-    
+
     if (headerContainer) {
         fetch('header.html')
             .then(response => {
@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
     const footerContainer = document.getElementById('footer-container');
-    
+
     if (footerContainer) {
         fetch('footer.html')
             .then(response => {
@@ -33,13 +33,19 @@ document.addEventListener('DOMContentLoaded', () => {
             })
             .then(data => {
                 footerContainer.innerHTML = data;
+
+                // Update analytics controls after the footer has loaded
+                if (typeof window.updateAnalyticsFooter === "function") {
+                    window.updateAnalyticsFooter();
+                }
             })
+
             .catch(error => {
                 console.error('Error loading footer:', error);
                 footerContainer.innerHTML = '<p>Error loading footer.</p>';
             });
     }
-}); 
+});
 
 function updateSelectorHeight() {
     const selector = document.getElementById("player-select-container");

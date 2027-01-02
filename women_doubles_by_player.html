@@ -5,10 +5,10 @@
       content="
         default-src 'self';
 
-        frame-src https://tnnslive.com https://*.instagram.com;
-        child-src https://tnnslive.com https://*.instagram.com;
+        frame-src https://tnnslive.com https://*.instagram.com ;
+        child-src https://tnnslive.com https://*.instagram.com ;
 
-        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com;
+        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com https://cdn.counter.dev;
 
         style-src 'self' 'unsafe-inline' https://tnnslive.com https://*.instagram.com;
 
@@ -16,18 +16,19 @@
 
         font-src 'self' https://tnnslive.com;
 
-        connect-src 'self' https://tnnslive.com https://*.instagram.com;
+        connect-src 'self' https://tnnslive.com https://*.instagram.com https://t.counter.dev;
 
         object-src 'none';
         base-uri 'self';
         form-action 'self';
-        frame-ancestors 'self';
+        <!--frame-ancestors 'self';-->
       ">
 <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Tournaments that count towards British women's ranking points for the last 52 weeks">
   <title>women's doubles ranking points breakdown – GB Tennis Data</title>
   <link rel="stylesheet" type="text/css" href="base_style.css">
+  <script src="counter.js" defer></script>
 </head>
 </body>
 <div id=header-container></div>
@@ -664,7 +665,7 @@ window.addEventListener("resize", updateSelectorHeight);
             <summary>
                 Not Counted tournaments (1)
             </summary>
-        <table id='not_counted_9' data-sort-asc='true'><thead><tr><th onclick='sortTable("not_counted_9",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("not_counted_9",1)'>Partner<span class='arrow'></span></th><th onclick='sortTable("not_counted_9",2)'>Date dropping<span class='arrow'></span></th><th onclick='sortTable("not_counted_9",3)'>Round<span class='arrow'></span></th><th onclick='sortTable("not_counted_9",4)'>Ranking points<span class='arrow'></span></th></tr></thead><tbody><tr><td>W15 Templeton, CA</td><td>A Chung</td><td>11 October 2027</td><td>R16 (WC)</td><td data-sort='-'>-</td></tr></tbody></table></details></div><div class='card' id='Maia_Lumsden' data-has-to-add='false' data-drop-match='false'><div class=card-header><h2>Maia Lumsden</h2><h3>Total points: 2349</h3></div>
+        <table id='not_counted_9' data-sort-asc='true'><thead><tr><th onclick='sortTable("not_counted_9",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("not_counted_9",1)'>Partner<span class='arrow'></span></th><th onclick='sortTable("not_counted_9",2)'>Date dropping<span class='arrow'></span></th><th onclick='sortTable("not_counted_9",3)'>Round<span class='arrow'></span></th><th onclick='sortTable("not_counted_9",4)'>Ranking points<span class='arrow'></span></th></tr></thead><tbody><tr><td>W15 Templeton, CA</td><td>A Chung</td><td>11 October 2027</td><td>R16 (WC)</td><td data-sort='-'>-</td></tr></tbody></table></details></div><div class='card' id='Maia_Lumsden' data-has-to-add='true' data-drop-match='false'><div class=card-header><h2>Maia Lumsden</h2><h3>Total points: 2349</h3></div>
         <details id="details_counted_71" open
                  onclick="toggleArrow('details_counted_71', 'arrow_counted_71')">
             <summary>
@@ -676,7 +677,13 @@ window.addEventListener("resize", updateSelectorHeight);
             <summary>
                 Not Counted tournaments (20)
             </summary>
-        <table id='not_counted_71' data-sort-asc='true'><thead><tr><th onclick='sortTable("not_counted_71",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("not_counted_71",1)'>Partner<span class='arrow'></span></th><th onclick='sortTable("not_counted_71",2)'>Date dropping<span class='arrow'></span></th><th onclick='sortTable("not_counted_71",3)'>Round<span class='arrow'></span></th><th onclick='sortTable("not_counted_71",4)'>Ranking points<span class='arrow'></span></th></tr></thead><tbody><tr><td>W100 Fujairah</td><td>H Dart</td><td>1 February 2027</td><td>Winner </td><td data-sort='100'>100</td></tr><tr><td>WTA250 Eastbourne</td><td>I. Haverlag</td><td>27 June 2027</td><td>SF </td><td data-sort='98'>98</td></tr><tr><td>WTA125 Birmingham</td><td>H Dart</td><td>7 June 2027</td><td>Final </td><td data-sort='81'>81</td></tr><tr><td>WTA250 Auckland</td><td>I. Haverlag</td><td>11 January 2027</td><td>QF </td><td data-sort='54'>54</td></tr><tr><td>WTA250 S’Hertogenbosch</td><td>I. Haverlag</td><td>14 June 2027</td><td>QF </td><td data-sort='54'>54</td></tr><tr><td>WTA250 Guangzhou</td><td>M Kozyreva</td><td>1 November 2027</td><td>QF </td><td data-sort='54'>54</td></tr><tr><td>WTA125 Istanbul</td><td>I. Haverlag</td><td>17 May 2027</td><td>SF </td><td data-sort='49'>49</td></tr><tr><td>WTA250 Ostrava</td><td>I. Haverlag</td><td>8 February 2027</td><td>QF </td><td data-sort='27'>27</td></tr><tr><td>WTA125 Midland</td><td>I. Haverlag</td><td>22 February 2027</td><td>QF </td><td data-sort='27'>27</td></tr><tr><td> Australia</td><td>Q Tang</td><td>1 February 2027</td><td>R64 </td><td data-sort='10'>10</td></tr><tr><td> Roland Garros</td><td>I. Haverlag</td><td>7 June 2027</td><td>R64 </td><td data-sort='10'>10</td></tr><tr><td> Wimbledon</td><td>H Dart</td><td>12 July 2027</td><td>R64 (WC)</td><td data-sort='10'>10</td></tr><tr><td>WTA1000 Canada</td><td>L Kichenok</td><td>12 August 2027</td><td>R16 </td><td data-sort='10'>10</td></tr><tr><td>WTA1000 Beijing</td><td>A Panova</td><td>11 October 2027</td><td>R32 </td><td data-sort='10'>10</td></tr><tr><td>WTA1000 Wuhan</td><td>A Panova</td><td>18 October 2027</td><td>R32 </td><td data-sort='10'>10</td></tr><tr><td>WTA250 Hobart</td><td>S Santamaria</td><td>17 January 2027</td><td>R16 </td><td data-sort='1'>1</td></tr><tr><td>WTA250 Bogota</td><td>I. Haverlag</td><td>5 April 2027</td><td>R16 </td><td data-sort='1'>1</td></tr><tr><td>WTA250 Rouen</td><td>I. Haverlag</td><td>19 April 2027</td><td>R16 </td><td data-sort='1'>1</td></tr><tr><td>WTA250 Rabat</td><td>I. Haverlag</td><td>23 May 2027</td><td>R16 </td><td data-sort='1'>1</td></tr><tr><td>WTA250 Hong Kong</td><td>M Kozyreva</td><td>1 November 2027</td><td>R16 </td><td data-sort='1'>1</td></tr></tbody></table></details></div><div class='card' id='Eliz_Maloney' data-has-to-add='false' data-drop-match='false'><div class=card-header><h2>Eliz Maloney</h2><h3>Total points: 132</h3></div>
+        <table id='not_counted_71' data-sort-asc='true'><thead><tr><th onclick='sortTable("not_counted_71",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("not_counted_71",1)'>Partner<span class='arrow'></span></th><th onclick='sortTable("not_counted_71",2)'>Date dropping<span class='arrow'></span></th><th onclick='sortTable("not_counted_71",3)'>Round<span class='arrow'></span></th><th onclick='sortTable("not_counted_71",4)'>Ranking points<span class='arrow'></span></th></tr></thead><tbody><tr><td>W100 Fujairah</td><td>H Dart</td><td>1 February 2027</td><td>Winner </td><td data-sort='100'>100</td></tr><tr><td>WTA250 Eastbourne</td><td>I. Haverlag</td><td>27 June 2027</td><td>SF </td><td data-sort='98'>98</td></tr><tr><td>WTA125 Birmingham</td><td>H Dart</td><td>7 June 2027</td><td>Final </td><td data-sort='81'>81</td></tr><tr><td>WTA250 Auckland</td><td>I. Haverlag</td><td>11 January 2027</td><td>QF </td><td data-sort='54'>54</td></tr><tr><td>WTA250 S’Hertogenbosch</td><td>I. Haverlag</td><td>14 June 2027</td><td>QF </td><td data-sort='54'>54</td></tr><tr><td>WTA250 Guangzhou</td><td>M Kozyreva</td><td>1 November 2027</td><td>QF </td><td data-sort='54'>54</td></tr><tr><td>WTA125 Istanbul</td><td>I. Haverlag</td><td>17 May 2027</td><td>SF </td><td data-sort='49'>49</td></tr><tr><td>WTA250 Ostrava</td><td>I. Haverlag</td><td>8 February 2027</td><td>QF </td><td data-sort='27'>27</td></tr><tr><td>WTA125 Midland</td><td>I. Haverlag</td><td>22 February 2027</td><td>QF </td><td data-sort='27'>27</td></tr><tr><td> Australia</td><td>Q Tang</td><td>1 February 2027</td><td>R64 </td><td data-sort='10'>10</td></tr><tr><td> Roland Garros</td><td>I. Haverlag</td><td>7 June 2027</td><td>R64 </td><td data-sort='10'>10</td></tr><tr><td> Wimbledon</td><td>H Dart</td><td>12 July 2027</td><td>R64 (WC)</td><td data-sort='10'>10</td></tr><tr><td>WTA1000 Canada</td><td>L Kichenok</td><td>12 August 2027</td><td>R16 </td><td data-sort='10'>10</td></tr><tr><td>WTA1000 Beijing</td><td>A Panova</td><td>11 October 2027</td><td>R32 </td><td data-sort='10'>10</td></tr><tr><td>WTA1000 Wuhan</td><td>A Panova</td><td>18 October 2027</td><td>R32 </td><td data-sort='10'>10</td></tr><tr><td>WTA250 Hobart</td><td>S Santamaria</td><td>17 January 2027</td><td>R16 </td><td data-sort='1'>1</td></tr><tr><td>WTA250 Bogota</td><td>I. Haverlag</td><td>5 April 2027</td><td>R16 </td><td data-sort='1'>1</td></tr><tr><td>WTA250 Rouen</td><td>I. Haverlag</td><td>19 April 2027</td><td>R16 </td><td data-sort='1'>1</td></tr><tr><td>WTA250 Rabat</td><td>I. Haverlag</td><td>23 May 2027</td><td>R16 </td><td data-sort='1'>1</td></tr><tr><td>WTA250 Hong Kong</td><td>M Kozyreva</td><td>1 November 2027</td><td>R16 </td><td data-sort='1'>1</td></tr></tbody></table></details>
+        <details id="details_to_add_71" open
+                 onclick="toggleArrow('details_to_add_71', 'arrow_to_add_71')">
+            <summary>
+                To Add tournaments (1)
+            </summary>
+        <table id='to_add_71' data-sort-asc='true'><thead><tr><th onclick='sortTable("to_add_71",0)'>Tournament<span class='arrow'></span></th><th onclick='sortTable("to_add_71",1)'>Partner<span class='arrow'></span></th><th onclick='sortTable("to_add_71",2)'>Date adding<span class='arrow'></span></th><th onclick='sortTable("to_add_71",3)'>Round<span class='arrow'></span></th><th onclick='sortTable("to_add_71",4)'>Ranking points<span class='arrow'></span></th><th onclick='sortTable("to_add_71",5)'>Replacing<span class='arrow'></span></th></tr></thead><tbody><tr><td>WTA250 Auckland</td><td>M Kozyreva</td><td>11 January 2027</td><td>R16 </td><td data-sort='1'>1</td><td>Not counting</td></tr></tbody></table></details></div><div class='card' id='Eliz_Maloney' data-has-to-add='false' data-drop-match='false'><div class=card-header><h2>Eliz Maloney</h2><h3>Total points: 132</h3></div>
         <details id="details_counted_26" open
                  onclick="toggleArrow('details_counted_26', 'arrow_counted_26')">
             <summary>

@@ -6,10 +6,10 @@
       content="
         default-src 'self';
 
-        frame-src https://tnnslive.com https://*.instagram.com;
-        child-src https://tnnslive.com https://*.instagram.com;
+        frame-src https://tnnslive.com https://*.instagram.com ;
+        child-src https://tnnslive.com https://*.instagram.com ;
 
-        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com;
+        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://tnnslive.com https://*.instagram.com https://cdn.counter.dev;
 
         style-src 'self' 'unsafe-inline' https://tnnslive.com https://*.instagram.com;
 
@@ -17,18 +17,19 @@
 
         font-src 'self' https://tnnslive.com;
 
-        connect-src 'self' https://tnnslive.com https://*.instagram.com;
+        connect-src 'self' https://tnnslive.com https://*.instagram.com https://t.counter.dev;
 
         object-src 'none';
         base-uri 'self';
         form-action 'self';
-        frame-ancestors 'self';
+        <!--frame-ancestors 'self';-->
       ">
 <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="British men competing in pro events this week">
   <title>Men competing in doubles this week – GB Tennis Data</title>
   <link rel="stylesheet" type="text/css" href="base_style.css">
+  <script src="counter.js" defer></script>
 </head>
 </body>
 <div id=header-container></div>
@@ -87,6 +88,30 @@ week-table th:nth-child(6), .roster-table td:nth-child(6) { width: 9%; }
       <td><a href="https://www.atptour.com/en/scores/current/brisbane/339/live-scores" target="_blank">Live scores</a></td>
       <td><a href="https://www.atptour.com/en/scores/current/brisbane/339/draws" target="_blank">Draw</a></td>
     </tr>
+    <tr>
+      <td>Joshua Paris <span style='font-size:0.8em; color:#808080;'>(& T Fancutt)</span></td>
+      <td>Challenger 125 Canberra</td>
+      <td>R16</td>
+      <td></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/canberra/7393/live-scores" target="_blank">Live scores</a></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/canberra/7393/draws?matchtype=doubles" target="_blank">Draw</a></td>
+    </tr>
+    <tr>
+      <td>David Stevenson & Marcus Willis</td>
+      <td>Challenger 125 Canberra</td>
+      <td>R16</td>
+      <td></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/canberra/7393/live-scores" target="_blank">Live scores</a></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/canberra/7393/draws?matchtype=doubles" target="_blank">Draw</a></td>
+    </tr>
+    <tr>
+      <td>Felix Gill <span style='font-size:0.8em; color:#808080;'>(& C Taberner)</span></td>
+      <td>Challenger 75 Noumea</td>
+      <td>R16</td>
+      <td></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/noumea/2205/live-scores" target="_blank">Live scores</a></td>
+      <td><a href="https://www.atptour.com/en/scores/current-challenger/noumea/2205/draws?matchtype=doubles" target="_blank">Draw</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -121,7 +146,7 @@ week-table th:nth-child(6), .roster-table td:nth-child(6) { width: 9%; }
   </tbody>
 </table>
    
-Last updated: 1 January 9:24AM
+Last updated: 2 January 10:43AM
 </div>
 </div>
 
